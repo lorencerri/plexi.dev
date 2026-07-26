@@ -1,5 +1,7 @@
 import classes from "./UserGrid.module.css";
 
+import { useRevealOnScroll } from "~/hooks/useRevealOnScroll";
+
 import { SimpleGrid, Container } from "@mantine/core";
 
 import lorencerriAvatar from "app/assets/avatars/lorencerri.webp";
@@ -27,7 +29,7 @@ const team = [
   },
   {
     name: "Zorotic",
-    title: "Administrator & Developer",
+    title: "Admin & Developer",
     avatar: zoroticAvatar,
     github: "@Zorotic",
     discord: "@zorotic",
@@ -116,13 +118,18 @@ const team = [
 ];
 
 export default function AvatarGrid() {
+  const { ref, revealed } = useRevealOnScroll();
+
   return (
     <Container>
       <SimpleGrid
+        ref={ref}
         cols={{ base: 1, sm: 2, lg: 3 }}
         spacing={{ base: 40, lg: 50 }}
         mt={40}
-        className={classes.grid}
+        className={`${classes.grid} ${classes.reveal} ${
+          revealed ? classes.revealed : ""
+        }`}
       >
         {team.map((member) => (
           <UserIcon
