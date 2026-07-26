@@ -6,6 +6,22 @@
     padding-bottom: 20px;
     padding-top: 0px;
   }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(700px, 90vw);
+    height: 420px;
+    background: radial-gradient(
+      closest-side,
+      rgba(59, 91, 219, 0.35),
+      rgba(59, 91, 219, 0)
+    );
+    pointer-events: none;
+  }
 }
 
 .title {
