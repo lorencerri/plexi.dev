@@ -21,8 +21,14 @@ export default function UserIcon({
   discord,
 }: UserIconProps) {
   return (
-    <Group wrap="nowrap">
-      <Avatar src={avatar} size={94} radius="md" className={classes.avatar} />
+    <Group wrap="nowrap" className={classes.container}>
+      <Avatar
+        src={avatar}
+        alt={name}
+        size={94}
+        radius="md"
+        className={classes.avatar}
+      />
 
       <div>
         <Text size="xs" c="dimmed" className={classes.title}>

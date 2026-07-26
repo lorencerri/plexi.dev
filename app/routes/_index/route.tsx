@@ -11,8 +11,22 @@ import { Heading } from "~/components/adaptive-ui/Text/Heading";
 import { Header } from "~/components/adaptive-ui/Layout/Header";
 import { Footer } from "~/components/adaptive-ui/Layout/Footer";
 
+const description =
+  "We're a community of developers and students centered around creating user-friendly applications and developer resources.";
+
 export const meta: MetaFunction = () => {
-  return [{ title: "Plexi Development" }];
+  return [
+    { title: "Plexi Development" },
+    { name: "description", content: description },
+    { property: "og:title", content: "Plexi Development" },
+    { property: "og:description", content: description },
+    { property: "og:image", content: "/logo.webp" },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary" },
+    { name: "twitter:title", content: "Plexi Development" },
+    { name: "twitter:description", content: description },
+    { name: "twitter:image", content: "/logo.webp" },
+  ];
 };
 
 const links = [

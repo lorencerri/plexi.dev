@@ -45,12 +45,16 @@ export default function App() {
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#1a1b1e" />
         <ColorSchemeScript defaultColorScheme="dark" />
         <Meta />
         <Links />
       </head>
       <body>
         <MantineProvider theme={theme} defaultColorScheme="dark">
+          <a href="#main-content" className="skip-link">
+            Skip to content
+          </a>
           <Outlet />
           <ScrollRestoration />
           <Scripts />
