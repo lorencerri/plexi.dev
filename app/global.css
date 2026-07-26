@@ -25,7 +25,10 @@ html {
 }
 
 .highlight {
-  color: #3b5bdb;
+  background: linear-gradient(90deg, #3b5bdb, #748ffc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
 }
 
 .mantine-Accordion-chevron {
@@ -35,5 +38,5 @@ html {
 }
 
 .mantine-Badge-inner {
-  margin-left: 1;
+  margin-left: 1px;
 }
