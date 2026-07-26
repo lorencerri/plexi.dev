@@ -12,6 +12,7 @@ import {
   ScrollRestoration,
 } from "@remix-run/react";
 import { ColorSchemeScript, createTheme, MantineProvider } from "@mantine/core";
+import { useScrollParallax } from "~/hooks/useScrollParallax";
 
 const theme = createTheme({
   colors: {
@@ -40,6 +41,8 @@ export const links: LinksFunction = () => [
 ];
 
 export default function App() {
+  useScrollParallax();
+
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
