@@ -6,7 +6,7 @@
   transition: transform 150ms ease, box-shadow 100ms ease;
 
   &:hover {
-    box-shadow: mantime-var(--mantine-shadow-md);
+    box-shadow: var(--mantine-shadow-md);
     transform: scale(1.1);
     cursor: pointer;
   }
@@ -26,5 +26,5 @@
 }
 
 .link {
-  text-underline-offset: var(--mantine-color-indigo-8);
+  text-decoration-color: var(--mantine-color-indigo-8);
 }
