@@ -1,5 +1,7 @@
 import classes from "./List.module.css";
 
+import { useRevealOnScroll } from "~/hooks/useRevealOnScroll";
+
 import {
   IconBrandDiscord,
   IconBrandGithub,
@@ -17,8 +19,15 @@ import { Accordion, Container } from "@mantine/core";
 import ListItem from "./ListItem";
 
 export default function List() {
+  const { ref, revealed } = useRevealOnScroll();
+
   return (
-    <Container className={classes.container}>
+    <Container
+      ref={ref}
+      className={`${classes.container} ${classes.reveal} ${
+        revealed ? classes.revealed : ""
+      }`}
+    >
       <Accordion
         maw={400}
         defaultValue="Discord Server"

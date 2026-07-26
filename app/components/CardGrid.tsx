@@ -1,17 +1,24 @@
 import classes from "./CardGrid.module.css";
 import Card from "./Card";
 
+import { useRevealOnScroll } from "~/hooks/useRevealOnScroll";
+
 import { SimpleGrid, Container } from "@mantine/core";
 import { IconClock, IconPackage, IconRobot } from "@tabler/icons-react";
 
 export default function CardGrid() {
+  const { ref, revealed } = useRevealOnScroll();
+
   return (
     <Container size={1050}>
       <SimpleGrid
+        ref={ref}
         spacing={{ base: 40, md: 50 }}
         cols={{ base: 1, md: 2 }}
         mt={40}
-        className={classes.grid}
+        className={`${classes.grid} ${classes.reveal} ${
+          revealed ? classes.revealed : ""
+        }`}
       >
         <Card
           title="Quick.db"
