@@ -21,7 +21,7 @@ export default function UserIcon({
   discord,
 }: UserIconProps) {
   return (
-    <Group wrap="nowrap">
+    <Group wrap="nowrap" className={classes.container}>
       <Avatar src={avatar} size={94} radius="md" className={classes.avatar} />
 
       <div>
