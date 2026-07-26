@@ -24,6 +24,17 @@
   }
 }
 
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .title {
   text-align: center;
   font-weight: 800;
@@ -31,19 +42,30 @@
   letter-spacing: -1px;
   color: #c1c2c5;
   margin-bottom: var(--mantine-spacing-sm);
+  animation: fadeInUp 600ms ease both;
 
   @media (max-width: $mantine-breakpoint-sm) {
     font-size: 28px;
     text-align: left;
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 }
 
 .description {
   text-align: center;
+  animation: fadeInUp 600ms ease both;
+  animation-delay: 100ms;
 
   @media (max-width: $mantine-breakpoint-sm) {
     font-size: var(--mantine-font-size-md);
     text-align: left;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
   }
 }
 
@@ -51,10 +73,16 @@
   margin-top: 20px;
   display: flex;
   justify-content: center;
+  animation: fadeInUp 600ms ease both;
+  animation-delay: 200ms;
 
   @media (max-width: $mantine-breakpoint-sm) {
     flex-direction: column;
     width: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
   }
 
   :nth-child(2) {
