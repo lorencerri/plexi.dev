@@ -1,5 +1,5 @@
 html {
-  background-color: #1a1b1e;
+  background-color: var(--mantine-color-body);
 }
 
 .highlight {
