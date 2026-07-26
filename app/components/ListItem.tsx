@@ -13,6 +13,14 @@ interface ListItemProps {
   link?: string;
 }
 
+const typeColors: Record<string, string> = {
+  Community: "grape",
+  Project: "blue",
+  Internal: "yellow",
+  Resource: "teal",
+  Website: "pink",
+};
+
 export default function ListItem({
   title,
   author,
@@ -25,7 +33,12 @@ export default function ListItem({
     <Accordion.Item key={title} value={title} className={classes.item}>
       <Accordion.Control icon={icon} className={classes.control}>
         <Text className={classes.title}>{title}</Text>
-        <Badge size="sm" color="red" variant="dot" className={classes.badge}>
+        <Badge
+          size="sm"
+          color={typeColors[type] ?? "red"}
+          variant="dot"
+          className={classes.badge}
+        >
           {type}
         </Badge>
         <Badge size="sm" variant="dot" className={classes.badge}>
