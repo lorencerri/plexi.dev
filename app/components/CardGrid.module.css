@@ -1,6 +1,6 @@
 .grid {
   position: relative;
   z-index: 1;
-  background-color: #1a1b1e;
+  background-color: var(--mantine-color-body);
   padding: 0 1rem;
 }
