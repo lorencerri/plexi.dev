@@ -52,6 +52,9 @@ export default function App() {
       </head>
       <body>
         <MantineProvider theme={theme} defaultColorScheme="dark">
+          <a href="#main-content" className="skip-link">
+            Skip to content
+          </a>
           <Outlet />
           <ScrollRestoration />
           <Scripts />

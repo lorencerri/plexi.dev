@@ -40,3 +40,21 @@ html {
 .mantine-Badge-inner {
   margin-left: 1px;
 }
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 8px;
+  z-index: 9999;
+  padding: 10px 16px;
+  border-radius: var(--mantine-radius-sm);
+  background-color: var(--mantine-primary-color-filled);
+  color: var(--mantine-color-white);
+  text-decoration: none;
+  font-weight: 500;
+  transition: top 150ms ease;
+
+  &:focus {
+    top: 8px;
+  }
+}
