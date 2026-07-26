@@ -22,7 +22,13 @@ export default function UserIcon({
 }: UserIconProps) {
   return (
     <Group wrap="nowrap" className={classes.container}>
-      <Avatar src={avatar} size={94} radius="md" className={classes.avatar} />
+      <Avatar
+        src={avatar}
+        alt={name}
+        size={94}
+        radius="md"
+        className={classes.avatar}
+      />
 
       <div>
         <Text size="xs" c="dimmed" className={classes.title}>
